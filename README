@@ -1,0 +1,32 @@
+SOLANA PULSE
+
+Solana Network Intelligence Dashboard
+
+SOLANA PULSE is a cryptocurrency market intelligence dashboard designed to monitor emerging Solana ecosystem trends, discover tokens, and track liquidity movements.
+
+Features
+	•	Trending Cryptocurrency Assets
+	•	Solana Trending Pools
+	•	Token Discovery and Search
+	•	Market Data Monitoring
+	•	Liquidity Monitoring
+	•	24-Hour Market Performance
+
+Technology Stack
+	•	React.js
+	•	JavaScript
+	•	CSS
+	•	CoinGecko API
+	•	Solana Ecosystem Data
+
+Data Provider
+
+Market data powered by CoinGecko.
+
+Project Status
+
+MVP – Initial Version.
+
+Developer
+
+Built as part of the CoinGecko x Superteam Solana hackathon
